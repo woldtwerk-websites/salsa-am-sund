@@ -1,0 +1,20 @@
+# Cache lifetimes for static files, injected into the `common_config` snippet of
+# web-build/Caddyfile.frankenphp. These are the same directives the production
+# image ships in woldtwerk-websites/containers frankenphp-drupal/Caddyfile, which
+# explains each rule. Keep both in sync.
+services:
+  web:
+    environment:
+      CADDY_SERVER_EXTRA_DIRECTIVES: |
+        @assets_aggregated {
+          file
+          path_regexp ^/sites/[^/]+/files/(css|js)/
+        }
+        header @assets_aggregated Cache-Control "public, max-age=31536000, immutable"
+
+        @assets_static {
+          file
+          path_regexp ^/(core|modules|themes|libraries|profiles)/.+\.(css|js|mjs|map|svg|avif|webp|png|jpe?g|gif|ico|woff2?|ttf|otf)$|^/sites/[^/]+/files/
+          not path_regexp ^/sites/[^/]+/files/(css|js)/
+        }
+        header @assets_static Cache-Control "public, max-age=31536000"

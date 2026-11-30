@@ -15488,16 +15488,16 @@
         },
         {
             "name": "woldtwerk-websites/scaffold",
-            "version": "v1.7.0",
+            "version": "v1.8.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/woldtwerk-websites/scaffold.git",
-                "reference": "bb3d1540fb5b087afc10dd7918d23f3ce2f8a709"
+                "reference": "a8e7f59f88bc8470ddc1ce7f1a75a5f587abeb9a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/woldtwerk-websites/scaffold/zipball/bb3d1540fb5b087afc10dd7918d23f3ce2f8a709",
-                "reference": "bb3d1540fb5b087afc10dd7918d23f3ce2f8a709",
+                "url": "https://api.github.com/repos/woldtwerk-websites/scaffold/zipball/a8e7f59f88bc8470ddc1ce7f1a75a5f587abeb9a",
+                "reference": "a8e7f59f88bc8470ddc1ce7f1a75a5f587abeb9a",
                 "shasum": ""
             },
             "type": "library",
@@ -15781,10 +15781,10 @@
             },
             "description": "Shared Drupal scaffold files for the woldtwerk-websites sites: DDEV, Vite+, CI workflows, tooling config",
             "support": {
-                "source": "https://github.com/woldtwerk-websites/scaffold/tree/v1.7.0",
+                "source": "https://github.com/woldtwerk-websites/scaffold/tree/v1.8.0",
                 "issues": "https://github.com/woldtwerk-websites/scaffold/issues"
             },
-            "time": "2026-11-21T18:12:20+00:00"
+            "time": "2026-11-30T09:58:50+00:00"
         },
         {
             "name": "workspace/workspace_admin_ui",
