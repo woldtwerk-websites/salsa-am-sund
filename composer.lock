@@ -2843,17 +2843,17 @@
         },
         {
             "name": "drupal/coffee",
-            "version": "2.0.1",
+            "version": "2.0.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/coffee.git",
-                "reference": "2.0.1"
+                "reference": "2.0.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/coffee-2.0.1.zip",
-                "reference": "2.0.1",
-                "shasum": "cc19f67fbf48c5946f8053093e100cbd07e96167"
+                "url": "https://ftp.drupal.org/files/projects/coffee-2.0.2.zip",
+                "reference": "2.0.2",
+                "shasum": "d4319264d380fa7a670c987fede8cea61a287e79"
             },
             "require": {
                 "drupal/core": "^10.2 || ^11.0"
@@ -2861,8 +2861,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.0.1",
-                    "datestamp": "1736247807",
+                    "version": "2.0.2",
+                    "datestamp": "1796233062",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -2906,6 +2906,7 @@
             "description": "Provides an Alfred like search box to navigate within your site.",
             "homepage": "https://drupal.org/project/coffee",
             "keywords": [
+                "Administration tools",
                 "Drupal"
             ],
             "support": {
@@ -2913,7 +2914,7 @@
                 "issues": "https://drupal.org/project/issues/coffee",
                 "irc": "irc://irc.freenode.org/drupal-contribute"
             },
-            "published-time": "2025-01-07T11:03:20+00:00"
+            "published-time": "2026-12-02T12:45:51+00:00"
         },
         {
             "name": "drupal/config_language_lock",
@@ -6141,17 +6142,17 @@
         },
         {
             "name": "drupal/openid_connect",
-            "version": "3.0.0-alpha10",
+            "version": "3.0.0-alpha11",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/openid_connect.git",
-                "reference": "3.0.0-alpha10"
+                "reference": "3.0.0-alpha11"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/openid_connect-3.0.0-alpha10.zip",
-                "reference": "3.0.0-alpha10",
-                "shasum": "8e74099b4a50da5fa1cbdbfd2b52884e22ab55d0"
+                "url": "https://ftp.drupal.org/files/projects/openid_connect-3.0.0-alpha11.zip",
+                "reference": "3.0.0-alpha11",
+                "shasum": "8d599491e16a3b99dbe9ab8aa962fa0871674709"
             },
             "require": {
                 "drupal/core": "^10.3 || ^11",
@@ -6167,8 +6168,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "3.0.0-alpha10",
-                    "datestamp": "1795551502",
+                    "version": "3.0.0-alpha11",
+                    "datestamp": "1796235230",
                     "security-coverage": {
                         "status": "not-covered",
                         "message": "Alpha releases are not covered by Drupal security advisories."
@@ -6219,7 +6220,7 @@
                 "source": "https://git.drupalcode.org/project/openid_connect",
                 "issues": "https://www.drupal.org/project/issues/openid_connect"
             },
-            "published-time": "2026-11-24T20:18:01+00:00"
+            "published-time": "2026-12-02T18:13:29+00:00"
         },
         {
             "name": "drupal/pathauto",
