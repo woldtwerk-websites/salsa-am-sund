@@ -70,7 +70,7 @@ jobs:
           php-version-file: .php-version
       - run: composer install --no-dev --prefer-dist --optimize-autoloader --no-interaction --no-progress
       # Its postinstall builds theme libraries.
-      - uses: voidzero-dev/setup-vp@12ac3887d08942687c0a9b09c59b320aacd7bf11 # v1.22.1
+      - uses: voidzero-dev/setup-vp@3496cbd4e491436c9ab28d631857a07692cf5a74 # v1.23.0
         with:
           node-version-file: .node-version
           cache: true
